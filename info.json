@@ -1,0 +1,21 @@
+{
+  "name": "Earth Coin",
+  "symbol": "ECN",
+  "decimals": 18,
+  "status": "active",
+  "id": "0x33D61992819174423DFE30DbAa208D30C55f05dE",
+  "type": "ERC20",
+  "website": "https://aporiondynamics.com/earthcoin",
+  "description": "Earth Coin (ECN) is a community-driven social currency designed for real-world exchange: 1 ECN = 1 sandwich, 1 beer, or 1 thing. Minted transparently and backed by agreements with vendors, ECN is built to escape debt-based cycles and support local economies.",
+  "explorer": "https://etherscan.io/token/0x33D61992819174423DFE30DbAa208D30C55f05dE",
+  "links": [
+    {
+      "name": "github",
+      "url": "https://github.com/aporion/earthcoin"
+    },
+    {
+      "name": "community",
+      "url": "https://discord.gg/aporion"
+    }
+  ]
+}
